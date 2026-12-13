@@ -1,6 +1,6 @@
 # Hi, I'm Syed Zaid Ibrahim 👋
 
-**Full-Stack Software Developer | B.Voc (PSSD) @ COCSIT (SRTMUN) | Incoming SDE Intern @ Better**
+**Full-Stack Software Developer | B.Voc (PSSD) @ COCSIT (SRTMUN) | Incoming SDE**
 
 I build lean, human-readable web applications across backend APIs, relational/NoSQL databases, and responsive frontends—focusing on clean architecture, security hardening, and practical developer utilities.
 
