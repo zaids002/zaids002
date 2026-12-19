@@ -41,14 +41,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<h3><a href="https://github.com/zaids002/Fashion-Street-Shopping-Portal">Fashion Street</a></h3>
+<p>Full-stack PHP &amp; MySQL e-commerce portal with promo codes, PDF invoices, sliding-window rate limiting, stock deduction, and admin sales analytics.</p>
+<p><sub>PHP · MySQL · JavaScript · CSS</sub></p>
+</td>
+<td width="50%" valign="top">
 <h3><a href="https://github.com/zaids002/devtrack">devtrack</a></h3>
 <p>Developer workflow and progress tracker designed to keep tasks, milestones, and builds organized.</p>
 <p><sub>React · JavaScript</sub></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/zaids002/BGMI-PROTFOLIO">BGMI-PROTFOLIO</a></h3>
-<p>Esports portfolio site showcasing team highlights and responsive UI design.</p>
-<p><sub>TypeScript · CSS</sub></p>
 </td>
 </tr>
 </table>
